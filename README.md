@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Felipe 👋
 
-<!--
-**Fdiazg/fdiazg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> Building software with a focus on architecture, cloud technologies, AI, and scalable systems.
 
-Here are some ideas to get you started:
+### Areas of Interest
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Software Architecture
+- Cloud Computing
+- Artificial Intelligence
+- Automation
+- Embedded Systems
+
+### Technologies
+
+TypeScript · React · Next.js · Node.js · PostgreSQL · MongoDB · Docker · Git
+
+### Currently Exploring
+
+- AWS
+- Distributed Systems
+- Large Language Models (LLMs)
